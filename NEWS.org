@@ -2,6 +2,10 @@
 #+author: Daniel Mendler
 #+language: en
 
+* Development
+
+- Fix: Ensure that ~org-modern-agenda~ only clears priority face overlays.
+
 * Version 1.15 (2026-07-22)
 
 - ~org-modern-hide-stars~: Add custom option to replace leading stars with space.
